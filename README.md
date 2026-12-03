@@ -59,7 +59,7 @@ The Junior's Curve's two papers share an overview repository, [the-juniors-curve
 
 | Paper | Where it stands | Repository |
 |---|---|---|
-| **On the Limits of Spiked Random Matrix Models for Transformer Weights** (Om Raut) | Complete manuscript, v1.0 release (November 2026); to be posted on arXiv. Pre-registered study: trained Pythia and OLMo weight matrices fail the spiked random-matrix regime check early in training, so the pre-registered persistence hypotheses were withdrawn. Code, results and the paper PDF are in the repository, with one script to regenerate every figure and number. Extension to larger models ran on Northeastern's Explorer cluster. | [omraut888/rmt-stability](https://github.com/omraut888/rmt-stability) |
+| **On the Limits of Spiked Random Matrix Models for Transformer Weights** (Om Raut) | Preprint in preparation. | Not public yet |
 
 ### Early-stage, no repository yet
 
