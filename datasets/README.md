@@ -20,6 +20,8 @@ This is the dataset index for [Humanitarians AI Research](../README.md), with th
 
 ## Treating AI as a Macro Shock
 
+[WRDS database guide for AI exposure research](wrds-ai-exposure.md): what each product contains, which papers it could support, and what access we have verified.
+
 | Dataset | Status and purpose | Where to get it |
 | --- | --- | --- |
 | SEC Financial Statement Data Sets and EDGAR bulk | **Used.** Quarterly XBRL archives from 2009 Q1 through 2026 Q3, plus company facts, submissions and ticker-to-CIK evidence. The first SEC build has 396,837 firm-quarter rows. This is a build count, not a cleaned estimation sample. | [SEC financial-statement downloads](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets); [EDGAR APIs and bulk files](https://www.sec.gov/search-filings/edgar-application-programming-interfaces); [panel documentation](https://github.com/nikbearbrown/treating-ai-as-a-macro-shock/blob/main/docs/PANEL.md) |
