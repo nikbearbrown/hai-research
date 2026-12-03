@@ -55,6 +55,12 @@ The Junior's Curve's two papers share an overview repository, [the-juniors-curve
 | **Do Residual Connections Matter? Evaluating 1D Residual Networks versus Plain Convolutional Networks for Low-SNR Bacterial Raman Spectroscopy** | Full draft. A final set of controlled ablation runs comes before submission. Venues under consideration: *Journal of Raman Spectroscopy*, *Analyst*, *Machine Learning: Science and Technology*. | [hspgit/RAMAN-Effect](https://github.com/hspgit/RAMAN-Effect) |
 | **Machine Learning for Surface-Enhanced Raman Spectroscopy: From Preprocessing to Deployment** (review) | Manuscript written. It is being positioned against earlier reviews before submission, and is not taking new contributors. Venues under consideration: *Digital Discovery*, *Applied Spectroscopy*, *Journal of Raman Spectroscopy*. | [sers-ml-review](https://github.com/nikbearbrown/sers-ml-review) |
 
+### Machine learning theory
+
+| Paper | Where it stands | Repository |
+|---|---|---|
+| **On the Limits of Spiked Random Matrix Models for Transformer Weights** (Om Raut) | Complete manuscript, v1.0 release (November 2026); to be posted on arXiv. Pre-registered study: trained Pythia and OLMo weight matrices fail the spiked random-matrix regime check early in training, so the pre-registered persistence hypotheses were withdrawn. Code, results and the paper PDF are in the repository, with one script to regenerate every figure and number. Extension to larger models ran on Northeastern's Explorer cluster. | [omraut888/rmt-stability](https://github.com/omraut888/rmt-stability) |
+
 ### Early-stage, no repository yet
 
 | Paper | Where it stands |
