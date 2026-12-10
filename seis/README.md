@@ -2,7 +2,7 @@
 
 For **current Northeastern Software Engineering and Information Systems (SEIS) master’s students** proposing a for-credit project connected to an active [Humanitarians AI research paper](../README.md#papers-in-progress). This is not the general route for [fellows or outside contributors](../CONTRIBUTING.md).
 
-[Copy the proposal template](proposal-template.md) · [Official SEIS guidelines, pp. 5–6](https://seis.northeastern.edu/wp-content/uploads/sites/7/seis-thesis.pdf#page=5)
+[Start here: how to apply](how-to-apply.md) · [Copy the proposal template](proposal-template.md) · [Official SEIS guidelines, pp. 5–6](https://seis.northeastern.edu/wp-content/uploads/sites/7/seis-thesis.pdf#page=5)
 
 ## Before asking for supervision
 
