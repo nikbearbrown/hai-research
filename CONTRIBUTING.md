@@ -1,5 +1,7 @@
 # How to contribute to a Humanitarians AI paper
 
+Current Northeastern SEIS students seeking course credit: use the [student project guide and proposal template](seis/README.md).
+
 Every paper in progress has its own public repository. Its README says what the paper is, where the draft is and what needs doing. Many also have a contributor guide (`CONTRIBUTING.md`) with paper-specific tasks. When a paper's own guide says something different from this page, follow the paper's guide. A model is [A New Shape for Work's guide](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/CONTRIBUTING.md).
 
 ## Getting started

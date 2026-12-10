@@ -2,7 +2,7 @@
 
 **Every paper we are working on, and the papers already published.**
 
-[How to contribute](CONTRIBUTING.md) · [Dataset catalog](datasets/README.md) · [Papers in progress](#papers-in-progress) · [Published work](#published-work)
+[How to contribute](CONTRIBUTING.md) · [SEIS student research projects](seis/README.md) · [Dataset catalog](datasets/README.md) · [Papers in progress](#papers-in-progress) · [Published work](#published-work)
 
 **We're inviting collaborators.** Each paper in progress has its own public repository, where you can read the current draft, or the plan if there is no draft yet, and see what needs doing. To help with a paper, read its repository's README, pick one task, and email Nik Bear Brown at bear@bearbrown.co to be added to that repository. You don't need to review a whole paper to help. The steps are in [How to contribute](CONTRIBUTING.md).
 
